@@ -1,0 +1,7 @@
+{
+  "id": "fnos",
+  "name": "飞牛音乐",
+  "description": "飞牛音乐 (fnOS Music) NAS 音源插件：支持曲库搜索、播放、歌词、歌单、收藏、最近播放与账密/网页/Token 登录。",
+  "author": "yanshuoqi",
+  "repo": "yanshuoqi/cloudy-plugin-fnos"
+}
