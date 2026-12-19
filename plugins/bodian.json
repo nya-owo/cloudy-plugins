@@ -1,0 +1,7 @@
+{
+  "id": "bodian",
+  "name": "波点音乐",
+  "description": "波点音乐音源插件：支持歌曲搜索、多音质播放、歌词获取、酷我账号/手机号快捷登录及登录态查询。",
+  "author": "yanshuoqi",
+  "repo": "yanshuoqi/cloudy-plugin-bodian"
+}

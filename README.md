@@ -11,6 +11,7 @@
 | 插件 | 仓库 |
 |---|---|
 | 网易云音乐（官方） | [nya-owo/cloudy-netease](https://github.com/nya-owo/cloudy-netease) |
+| 波点音乐 | [yanshuoqi/cloudy-plugin-bodian](https://github.com/yanshuoqi/cloudy-plugin-bodian) |
 
 ## 提交你的插件
 
