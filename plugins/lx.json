@@ -1,0 +1,7 @@
+{
+  "id": "lx",
+  "name": "洛雪自定义音源",
+  "description": "Cloudy 上游兼容洛雪 HTTP 自定义音源插件：按动态域名授权，支持脚本导入与测速。",
+  "author": "ysq-06",
+  "repo": "ysq-06/cloudy-upstream-plugin-lx"
+}
