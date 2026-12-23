@@ -1,0 +1,7 @@
+{
+  "id": "bodian",
+  "name": "波点音乐",
+  "description": "Cloudy 上游兼容波点音乐音源插件：搜索、多音质播放、歌词与登录态查询。",
+  "author": "ysq-06",
+  "repo": "ysq-06/cloudy-upstream-plugin-bodian"
+}
