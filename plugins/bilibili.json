@@ -1,0 +1,7 @@
+{
+  "id": "bilibili",
+  "name": "哔哩哔哩音乐",
+  "description": "Cloudy 上游兼容哔哩哔哩音源插件：WBI 搜索、音轨播放与 CC 字幕歌词。",
+  "author": "ysq-06",
+  "repo": "ysq-06/cloudy-upstream-plugin-bilibili"
+}
