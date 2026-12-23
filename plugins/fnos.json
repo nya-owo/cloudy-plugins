@@ -1,0 +1,7 @@
+{
+  "id": "fnos",
+  "name": "飞牛音乐",
+  "description": "Cloudy 上游兼容飞牛音乐 (fnOS Music) NAS 音源插件：搜索、播放、歌词、歌单与收藏。",
+  "author": "ysq-06",
+  "repo": "ysq-06/cloudy-upstream-plugin-fnos"
+}

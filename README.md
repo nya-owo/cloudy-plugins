@@ -11,6 +11,7 @@
 | 插件 | 仓库 |
 |---|---|
 | 网易云音乐（官方） | [nya-owo/cloudy-netease](https://github.com/nya-owo/cloudy-netease) |
+| 飞牛音乐 | [ysq-06/cloudy-upstream-plugin-fnos](https://github.com/ysq-06/cloudy-upstream-plugin-fnos) |
 
 ## 提交你的插件
 
