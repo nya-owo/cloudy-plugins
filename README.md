@@ -11,6 +11,7 @@
 | 插件 | 仓库 |
 |---|---|
 | 网易云音乐（官方） | [nya-owo/cloudy-netease](https://github.com/nya-owo/cloudy-netease) |
+| 汽水音乐 | [hjphh11/cloudy-qishui](https://github.com/hjphh11/cloudy-qishui) |
 
 ## 提交你的插件
 
